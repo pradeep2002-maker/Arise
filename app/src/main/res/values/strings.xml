@@ -1,0 +1,123 @@
+<resources>
+    <string name="app_name">My Tasks</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_all_tasks">Tasks</string>
+    <string name="title_all_tasks">All Tasks</string>
+    <string name="nav_settings">Settings</string>
+    <string name="fab_add_task">Add task</string>
+
+    <string name="greeting_morning">Good morning</string>
+    <string name="greeting_afternoon">Good afternoon</string>
+    <string name="greeting_evening">Good evening</string>
+    <string name="dashboard_total">Total</string>
+    <string name="dashboard_completed">Completed</string>
+    <string name="dashboard_pending">Pending</string>
+    <string name="dashboard_daily_progress">Daily progress</string>
+    <string name="dashboard_todays_tasks">Today\'s tasks</string>
+    <string name="dashboard_upcoming">Upcoming</string>
+    <string name="dashboard_see_all">See all</string>
+    <string name="dashboard_categories">Categories</string>
+    <string name="dashboard_all_done">All caught up for today!</string>
+    <string name="dashboard_no_tasks_today">No tasks scheduled for today.</string>
+
+    <string name="filter_all">All</string>
+    <string name="filter_today">Today</string>
+    <string name="filter_upcoming">Upcoming</string>
+    <string name="filter_pending">Pending</string>
+    <string name="filter_completed">Completed</string>
+    <string name="search_tasks_hint">Search tasks...</string>
+    <string name="sort_label">Sort</string>
+    <string name="sort_due_date">Due date</string>
+    <string name="sort_priority">Priority</string>
+    <string name="sort_created">Newest</string>
+
+    <string name="calendar_today_button">Today</string>
+    <string name="calendar_no_tasks_date">No tasks scheduled for this day</string>
+    <string name="calendar_add_for_date">Add task</string>
+
+    <string name="task_add_title">New Task</string>
+    <string name="task_edit_title">Edit Task</string>
+    <string name="task_title_label">Task title</string>
+    <string name="task_title_placeholder">e.g. Finish project report</string>
+    <string name="task_title_error">Please enter a task title</string>
+    <string name="task_description_label">Description (optional)</string>
+    <string name="task_description_placeholder">Add notes, links, or details</string>
+    <string name="task_category_label">Category</string>
+    <string name="task_priority_label">Priority</string>
+    <string name="task_schedule_label">Schedule</string>
+    <string name="task_date_label">Date</string>
+    <string name="task_time_label">Time</string>
+    <string name="task_no_time">No time set</string>
+    <string name="task_repeat_label">Repeat</string>
+    <string name="task_reminder_label">Reminder notification</string>
+    <string name="task_reminder_subtitle">Notify at scheduled date &amp; time</string>
+    <string name="task_save">Save Task</string>
+    <string name="task_update">Update Task</string>
+    <string name="task_delete">Delete</string>
+    <string name="task_delete_title">Delete task?</string>
+    <string name="task_delete_message">This task will be permanently removed from your device.</string>
+    <string name="task_cancel">Cancel</string>
+    <string name="task_undo">Undo</string>
+    <string name="task_deleted_message">Task deleted</string>
+    <string name="task_completed_repeat_message">Completed! Next task scheduled for %1$s</string>
+
+    <string name="category_personal">Personal</string>
+    <string name="category_education">Education</string>
+    <string name="category_work">Work</string>
+    <string name="category_shopping">Shopping</string>
+    <string name="category_other">Other</string>
+
+    <string name="priority_high">High</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_low">Low</string>
+
+    <string name="repeat_none">No repeat</string>
+    <string name="repeat_daily">Daily</string>
+    <string name="repeat_weekly">Weekly</string>
+    <string name="repeat_monthly">Monthly</string>
+
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme_label">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_profile">Profile</string>
+    <string name="settings_name_label">Display name</string>
+    <string name="settings_name_subtitle_empty">Tap to personalize your greeting</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_reminders_toggle">Enable reminders</string>
+    <string name="settings_reminders_subtitle">Schedule local notifications for tasks</string>
+    <string name="settings_permission_granted">Notification permission granted</string>
+    <string name="settings_permission_needed">Notification permission is required for reminders</string>
+    <string name="settings_grant_permission">Grant</string>
+    <string name="settings_test_notification">Send test notification</string>
+    <string name="settings_test_notification_sent">Test notification sent</string>
+    <string name="settings_data">Storage &amp; Data</string>
+    <string name="settings_offline_badge">Stored locally on device (Room DB)</string>
+    <string name="settings_clear_completed">Clear completed tasks</string>
+    <string name="settings_clear_completed_title">Clear completed tasks?</string>
+    <string name="settings_clear_completed_message">This will permanently remove all %1$d completed tasks.</string>
+    <string name="settings_about">About</string>
+    <string name="settings_version_label">Version 1.0</string>
+    <string name="settings_privacy_note">Works 100% offline. Your tasks stay privately on your phone.</string>
+
+    <string name="notification_channel_name">Task Reminders</string>
+    <string name="notification_channel_description">Notifications for your scheduled tasks</string>
+    <string name="notification_action_done">Mark done</string>
+    <string name="notification_test_title">My Tasks reminder check</string>
+    <string name="notification_test_body">Notifications are working! You will be alerted when tasks are due.</string>
+
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_previous_month">Previous month</string>
+    <string name="cd_next_month">Next month</string>
+    <string name="cd_delete_task">Delete task</string>
+    <string name="cd_edit_task">Edit task</string>
+    <string name="cd_toggle_complete">Toggle task completion</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_dashboard_banner">Decorative teal abstract waves</string>
+    <string name="cd_empty_tasks">Illustration of a clean desk and checklist</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_reminder_on">Reminder enabled</string>
+    <string name="cd_repeating">Repeating task</string>
+</resources>

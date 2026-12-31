@@ -1,0 +1,6 @@
+{
+  "name": "My Tasks",
+  "description": "Offline task manager with scheduling, reminders, calendar, priorities, and categories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
